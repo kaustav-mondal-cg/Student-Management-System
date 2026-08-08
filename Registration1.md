@@ -3,4 +3,6 @@
 - Name
 - Email
 - Phone
+- Passowrd
+- Location
   
